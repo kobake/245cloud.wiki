@@ -1,4 +1,5 @@
+```
 export FACEBOOK_KEY='1802298863358435'
 export FACEBOOK_SECRET='bxxxx5'
-
 bundle exec rails s -p 3001 -b 0.0.0.0
+```
