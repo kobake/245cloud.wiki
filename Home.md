@@ -6,4 +6,5 @@ bundle exec rake db:setup
 bundle exec rails s -p 3001 -b 0.0.0.0
 ```
 
-http://virtual.clock-up.jp:3001
+- https://developers.facebook.com/apps/1802298863358435/dashboard/
+- http://virtual.clock-up.jp:3001
